@@ -1,4 +1,4 @@
-# Snowdrift
+# Snowgeek
 
 Snow for your Mac. It falls on your desktop, piles up on your open windows and slides off when you shake them.
 
@@ -8,12 +8,10 @@ Snow for your Mac. It falls on your desktop, piles up on your open windows and s
 
 You need macOS 15 or later.
 
-1. [Download Snowdrift.zip](https://github.com/oneofthegeeks/snowdrift-app/releases/latest/download/Snowdrift.zip) and open it.
-2. Drag **Snowdrift** to your Applications folder and open it. macOS says it can't check the app: click **Done**.
-3. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+1. [Download Snowgeek.zip](https://github.com/oneofthegeeks/snowgeek-app/releases/latest/download/Snowgeek.zip) and open it.
+2. Drag **Snowgeek** to your Applications folder and open it.
 
-Step 3 is needed because this early version is not signed with Apple yet. Only continue if you trust
-where you got it.
+It is signed and checked by Apple. The first time, macOS asks whether to open an app from the internet: click **Open**.
 
 Then look for the snowflake in your menu bar.
 
@@ -24,7 +22,9 @@ Then look for the snowflake in your menu bar.
 - **Mountains** grow along the bottom of the screen, behind or in front of your windows.
 - **Send a Skier** across them. A chairlift brings more to the top.
 - **Play the Ski Game** in a window of its own.
-- **Start at Login** opens Snowdrift when you log in.
+- **Fairy Lights** hang along the tops of your windows.
+- **Use with Siri…** shows how to run Snowgeek's actions from Shortcuts and Siri.
+- **Start at Login** opens Snowgeek when you log in.
 
 ## The ski game
 
@@ -48,17 +48,18 @@ They work from any app. Hold **Control + Option + Command** and press:
 | **P** | Pile up snow now |
 | **X** | Shake it all off |
 | **L** | Snow on or off |
+| **F** | Fairy lights on or off |
 | **W** | Keep flakes off windows, on or off |
 | **0**, **1**, **2** | Mountains off, behind your windows, or in front |
 
 ## Good to know
 
 - It reads where your windows are, never what is in them or what they are called. It asks for no permissions.
-- It does not use the internet, so it does not update itself. To update, quit Snowdrift, download it again and replace
-  the one in Applications. macOS may ask you to click **Open Anyway** again.
+- It does not use the internet, so it does not update itself. To update, quit Snowgeek, download it again and replace
+  the one in Applications.
 - It respects Reduce Motion and Low Power Mode.
 - It is built for Apple and Intel Macs, but has only been tried on an Apple one.
 
-**To remove it:** switch off Start at Login, quit Snowdrift from the snowflake, and drag it from Applications to the Trash.
+**To remove it:** switch off Start at Login, quit Snowgeek from the snowflake, and drag it from Applications to the Trash.
 
-Something wrong? [Open an issue](https://github.com/oneofthegeeks/snowdrift-app/issues).
+Something wrong? [Open an issue](https://github.com/oneofthegeeks/snowgeek-app/issues). See also [Help](SUPPORT.md) and [Privacy](PRIVACY.md).
